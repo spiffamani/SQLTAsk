@@ -1,0 +1,3 @@
+select  WarehouseID
+
+from inventory;
